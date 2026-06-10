@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# System files
+.DS_Store
+
+# Temporary/debug logs
+debug.txt
+*.log
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
